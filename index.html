@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Fedebiblia</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #111, #222);
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      font-size: 40px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin-top: 20px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📖 FEDEBIBLIA</h1>
+  <p id="versiculo">Tocá el botón y recibí la palabra.</p>
+
+  <button onclick="nuevoVersiculo()">Versículo del día</button>
+
+  <script>
+    const versiculos = [
+      "Y Fede dijo: hoy no se estudia. — Asado 3:16",
+      "Donde hay mate, hay fe. — Tradiciones 2:10",
+      "El que madruga... cancela. — Siesta 1:1",
+      "No era destino, era WiFi lento. — Tecnología 4:20",
+      "La vida es corta, pedí doble paty. — Parrilla 7:7"
+    ];
+
+    function nuevoVersiculo() {
+      const random = Math.floor(Math.random() * versiculos.length);
+      document.getElementById("versiculo").innerText = versiculos[random];
+    }
+  </script>
+
+</body>
+</html>
